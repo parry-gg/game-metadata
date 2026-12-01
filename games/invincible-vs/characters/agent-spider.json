@@ -1,0 +1,10 @@
+{
+  "name": "Agent Spider",
+  "variants": [
+    {
+      "images": {
+        "stock_icon": "https://parrygg.b-cdn.net/01a23355-e959-7a07-ad24-1f5917735545.png"
+      }
+    }
+  ]
+}
